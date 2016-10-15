@@ -5,6 +5,8 @@ The two important tables with the majority of the data are Study and SNP. In add
 Study
 =====
 
+To query studies, it is recommended to use the query.get_studies() function.
+
 +------------------+---------------------------------------------------------------------------------+--------------+
 | Column           | Description                                                                     | Type         |
 +==================+=================================================================================+==============+
@@ -199,24 +201,38 @@ SNP
 Phenotype
 =========
 
+All available phenotypes are available on the `Phenotypes wiki page <https://github.com/MikeDacre/grasp/wiki/Phenotypes>`_
+
 - id
 - phenotype
+- studies (link to Study table)
+- snps (link to SNP table)
 
 PhenoCats
 =========
 
+All phenotype categories are available on the `Phenotype Categories wiki page <https://github.com/MikeDacre/grasp/wiki/Phenotype-Categories>`_
+
 - id
 - population
 - alias
+- studies (link to Study table)
+- snps (link to SNP table)
 
 Population
 ==========
 
 - id
 - population
+- studies (link to Study table)
+- snps (link to SNP table)
+
+All population entries are available on the `Populations wiki page <https://github.com/MikeDacre/grasp/wiki/Populations>`_
 
 Platform
 ========
 
 - id
 - platform
+- studies (link to Study table)
+- snps (link to SNP table)
