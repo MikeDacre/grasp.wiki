@@ -1,2 +1,8 @@
+Please see the main README for information about the use of this module. This wiki is for tips and additional discussion and reference.
 
-Welcome to the grasp wiki!
+In particular, it is worth referring to the `Table Columns <https://github.com/MikeDacre/grasp/wiki/Table-Columns>`_ page, and also to the phenotype and population reference pages:
+
+- `Phenotypes <https://github.com/MikeDacre/grasp/wiki/Phenotypes>`_
+- `Phenotype Categories <https://github.com/MikeDacre/grasp/wiki/Phenotype-Categories>`_
+- `Populations <https://github.com/MikeDacre/grasp/wiki/Populations>`_
+- `Population Flage <https://github.com/MikeDacre/grasp/wiki/Population-Flags>`_
