@@ -1,4 +1,6 @@
-The two important tables with the majority of the data are Study and SNP. In addition, phenotype data is stored in Phenotype and PhenoCats, population data is in Population, and platforms are in Platform.
+The two important tables with the majority of the data are Study and SNP. In
+addition, phenotype data is stored in Phenotype and PhenoCats, population data
+is in Population, and platforms are in Platform.
 
 .. contents:: **Contents**
 
@@ -119,13 +121,14 @@ To query studies, it is recommended to use the query.get_studies() function.
 | replication_size | Replication Sample Size, string description of integer population counts above. | String       |
 +------------------+---------------------------------------------------------------------------------+--------------+
 
+
 SNP
 ===
 
 +--------------------+---------------------+--------------+
 | Column             | Description         | Type         |
 +====================+=====================+==============+
-| id                 | ID                  | BigInteger   |
+| id                 | NHLBIkey            | BigInteger   |
 +--------------------+---------------------+--------------+
 | snpid              | SNPid               | String       |
 +--------------------+---------------------+--------------+
@@ -201,7 +204,8 @@ SNP
 Phenotype
 =========
 
-All available phenotypes are available on the `Phenotypes wiki page <https://github.com/MikeDacre/grasp/wiki/Phenotypes>`_
+All available phenotypes are available on the `Phenotypes wiki page
+<https://github.com/MikeDacre/grasp/wiki/Phenotypes>`_
 
 - id
 - phenotype
@@ -211,7 +215,8 @@ All available phenotypes are available on the `Phenotypes wiki page <https://git
 PhenoCats
 =========
 
-All phenotype categories are available on the `Phenotype Categories wiki page <https://github.com/MikeDacre/grasp/wiki/Phenotype-Categories>`_
+All phenotype categories are available on the `Phenotype Categories wiki page
+<https://github.com/MikeDacre/grasp/wiki/Phenotype-Categories>`_
 
 - id
 - population
@@ -227,7 +232,8 @@ Population
 - studies (link to Study table)
 - snps (link to SNP table)
 
-All population entries are available on the `Populations wiki page <https://github.com/MikeDacre/grasp/wiki/Populations>`_
+All population entries are available on the `Populations wiki page
+<https://github.com/MikeDacre/grasp/wiki/Populations>`_
 
 Platform
 ========
