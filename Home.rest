@@ -1,1 +1,0 @@
-Please see the main README for information about the use of this module. This wiki is for tips and additional discussion and reference.
